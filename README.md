@@ -1,2 +1,2 @@
-# Hello-Word
-For practicing
+n = int(input())
+print(n)
